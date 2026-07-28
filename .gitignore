@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.codeflicker/
+.pytest_cache/
+*.zip
+*.rar
+*.pkl
+*.log
+logs/
+.env
+jimeng_img_cache/
